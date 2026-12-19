@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- =========================================
+         [01] PAGE SETTINGS
+    ========================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080812">
+
+    <title>Chhunlang Kong | Personal Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <canvas id="spaceCanvas" aria-hidden="true"></canvas>
+
+    <!-- =========================================
+         [02] NAVIGATION BAR
+    ========================================== -->
+    <header>
+        <div class="container nav">
+
+            <a class="logo" href="#home">
+                CK<span>.</span>PORTFOLIO
+            </a>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+            <nav id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- =========================================
+         [03] HOME / INTRODUCTION
+    ========================================== -->
+    <main>
+
+        <section class="container hero" id="home">
+
+            <div class="reveal">
+
+                <div class="eyebrow">
+                    Personal Portfolio / IT Student
+                </div>
+
+                <h1>
+                    Hello, I'm<br>
+                    <span class="accent">Chhunlang Kong</span>
+                </h1>
+
+                <p>
+                    A motivated and responsible individual
+                    from Cambodia who is eager to learn,
+                    contribute to a team, and grow through
+                    new professional opportunities.
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn" href="#about">
+                        Explore My Profile
+                    </a>
+
+                    <a class="btn secondary" href="#contact">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE PHOTO -->
+
+            <div>
+
+                <div class="profile-wrap reveal">
+
+                    <div class="profile-frame"></div>
+
+                    <div class="profile-inner">
+
+
+                        <img
+                            id="profileImage"
+                            src="owner.jpg"
+                            alt="My Profile Photo"
+                        >
+
+                    </div>
+
+                    <div class="profile-tag">
+                        AVAILABLE TO LEARN
+                    </div>
+
+                </div>
+
+                <!-- Upload Profile Photo -->
+
+                <div class="photo-control">
+
+                    <label for="photoUpload">
+                        + Add / Change Profile Photo
+                    </label>
+
+                    <input
+                        id="photoUpload"
+                        type="file"
+                        accept="image/*"
+                    >
+
+                    <br>
+
+                    Choose an image from your device.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [04] ABOUT ME
+        ========================================== -->
+
+        <section id="about">
+
+            <div class="container">
+
+                <div class="section-head reveal">
+
+                    <div class="kicker">
+                        01 / Introduction
+                    </div>
+
+                    <h2>About Me</h2>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="panel reveal">
+
+                        <p>
+                            My name is Chhunlang Kong.
+                            I am a Cambodian high school graduate
+                            with an interest in developing my skills
+                            and gaining practical work experience.
+
+                            I am honest, hardworking, responsible,
+                            and adaptable.
+
+                            I enjoy working with others, learning
+                            new things, and taking on challenges
+                            that help me improve.
+                        </p>
+
+                    </div>
+
+
+                    <div class="panel info-list reveal">
+
+                        <div class="info-row">
+                            <span>Location</span>
+                            <span>Kandal, Cambodia</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span>Nationality</span>
+                            <span>Cambodian</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span>Education</span>
+                            <span>High School Graduate</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span>Languages</span>
+                            <span>Khmer, English</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span>Career Goal</span>
+                            <span>Learn & Contribute</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [05] EDUCATION
+        ========================================== -->
+
+        <section id="education">
+
+            <div class="container">
+
+                <div class="section-head reveal">
+
+                    <div class="kicker">
+                        02 / Learning
+                    </div>
+
+                    <h2>Education</h2>
+
+                </div>
+
+
+                <div class="panel reveal">
+
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+
+                            <h3>High School Diploma</h3>
+
+                            <p>
+                                Derm Reus High School
+                                · School Year 2025–2026
+                            </p>
+
+                            <p>
+                                Completed high school education
+                                and developed a foundation in
+                                communication, teamwork, and
+                                problem-solving through classroom
+                                and group activities.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [06] SKILLS
+        ========================================== -->
+
+        <section id="skills">
+
+            <div class="container">
+
+                <div class="section-head reveal">
+
+                    <div class="kicker">
+                        03 / Strengths
+                    </div>
+
+                    <h2>My Skills</h2>
+
+                </div>
+
+
+                <div class="panel reveal">
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Microsoft Office
+                        </span>
+
+                        <span class="skill">
+                            Internet & Email
+                        </span>
+
+                        <span class="skill">
+                            Communication
+                        </span>
+
+                        <span class="skill">
+                            Teamwork
+                        </span>
+
+                        <span class="skill">
+                            Problem Solving
+                        </span>
+
+                        <span class="skill">
+                            Customer Service
+                        </span>
+
+                        <span class="skill">
+                            Time Management
+                        </span>
+
+                        <span class="skill">
+                            Adaptability
+                        </span>
+
+                        <span class="skill">
+                            Willingness to Learn
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [07] WORK EXPERIENCE
+        ========================================== -->
+
+        <section id="experience">
+
+            <div class="container">
+
+                <div class="section-head reveal">
+
+                    <div class="kicker">
+                        04 / Practical Experience
+                    </div>
+
+                    <h2>Experience</h2>
+
+                </div>
+
+
+                <div class="cards">
+
+                    <!-- BARISTA EXPERIENCE -->
+
+                    <article class="card reveal">
+
+                        <div class="symbol">☕</div>
+
+                        <h3>Stock Managment</h3>
+
+                        <p>
+                            Experience preparing caries
+                            and supporting day-to-day stock tasks,
+                            with a focus on service, care,
+                            and working efficiently.
+                        </p>
+
+                    </article>
+
+
+                    <!-- VOLUNTEER EXPERIENCE -->
+
+                    <article class="card reveal">
+
+                        <div class="symbol">✦</div>
+
+                        <h3>Community Volunteering</h3>
+
+                        <p>
+                            Helped with community volunteer
+                            activities and learned the value
+                            of cooperation, responsibility,
+                            and supporting others.
+                        </p>
+
+                    </article>
+
+
+                    <!-- SCHOOL EXPERIENCE -->
+
+                    <article class="card reveal">
+
+                        <div class="symbol">⌘</div>
+
+                        <h3>School Activities</h3>
+
+                        <p>
+                            Participated in group projects
+                            and school activities that
+                            strengthened communication,
+                            teamwork, and problem-solving skills.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [08] PERSONAL INTERESTS
+        ========================================== -->
+
+        <section id="personal">
+
+            <div class="container">
+
+                <div class="section-head reveal">
+
+                    <div class="kicker">
+                        05 / Beyond Work
+                    </div>
+
+                    <h2>Personal Interests</h2>
+
+                </div>
+
+
+                <div class="cards">
+
+                    <article class="card reveal">
+
+                        <div class="symbol">▤</div>
+
+                        <h3>Reading</h3>
+
+                        <p>
+                            Enjoy reading books and
+                            discovering useful ideas.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card reveal">
+
+                        <div class="symbol">⚽</div>
+
+                        <h3>Sports</h3>
+
+                        <p>
+                            Enjoy playing sports
+                            and being active.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card reveal">
+
+                        <div class="symbol">♫</div>
+
+                        <h3>Music</h3>
+
+                        <p>
+                            Enjoy listening to music
+                            in my free time.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             [09] CONTACT INFORMATION
+        ========================================== -->
+
+        <section id="contact">
+
+            <div class="container">
+
+                <div class="panel contact-box reveal">
+
+                    <div class="kicker">
+                        06 / Get In Touch
+                    </div>
+
+                    <h2>Let's Connect</h2>
+
+                    <p>
+                        Thank you for visiting my portfolio.
+
+                        I welcome opportunities to learn,
+                        build experience, and contribute
+                        positively to a workplace.
+                    </p>
+
+
+                    <a
+                        class="btn"
+                        href="mailto:kongchhunlang200i2021@gmail.com"
+                    >
+                        Email Me
+                    </a>
+
+
+                    <p style="font-size: .8rem; margin-top: 16px;">
+
+                        Email:
+                        chhunlangkong.it@gmail.com
+
+                    <p style="font-size: .8rem; margin-top: 16px;">   
+                        
+                        Phone:
+                        070972445
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         [10] FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            © <span id="year"></span>
+            Chhunlang Kong · Personal Portfolio
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         [11] CONNECT JAVASCRIPT
+    ========================================== -->
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
